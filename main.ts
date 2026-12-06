@@ -26,7 +26,7 @@ import { join } from "node:path";
 const GATE_MAX = 280;
 
 const ENTRY =
-  "BTC $41,850 at the 00:00 UTC 7 Dec Binance daily close: thin Sunday books let ETH-led de-risking cascade through stops under today's lows.";
+  "BTC $41,850 at the 00:00 UTC 7 Dec Binance daily close: thin Sunday books let ETH-led de-risking cascade through clustered stops beneath today's lows.";
 
 function problems(s: string): string[] {
   const out: string[] = [];
